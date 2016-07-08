@@ -1,0 +1,1 @@
+In this Wiki you can find various tutorials on how to use the easyGWASCore Framework. Just follow the menu on the right.
